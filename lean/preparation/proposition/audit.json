@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The two delimiters are distinct from encoded bits. The length budget remains defined at the empty input and the coin count remains finite.",
+      "clause": "unconditional",
+      "conclusion": "Existential followed by universal acceptance represents the requested second existential level. The statement preserves the language on every input.",
+      "definitions": "The implication only assumes that a language has a public-coin verifier. No circuit hypothesis is included at this locator.",
+      "dependencies": "The definitions use the pinned Mathlib polynomial-time Turing machine structure and finite Boolean functions as strings.",
+      "hypotheses": "The Turing machine has polynomial time in the serialized input length. Both message lengths can be increased to a common polynomial by padding.",
+      "nonvacuity": "A verifier that always accepts realizes the language of all inputs with every coin string counted. One that rejects every input realizes the empty language.",
+      "quantifiers": "Every binary language and input is bound. Each witness and challenge is indexed by a finite set whose cardinality is fixed by its bit length.",
+      "scope_and_credit": "The fixed source states the unconditional goal and cites the original uniform hardness and randomness paper. Its Section 8.3 gives the same direction.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The two delimiters are distinct from encoded bits. The length budget remains defined at the empty input and the coin count remains finite.",
+      "clause": "source",
+      "conclusion": "Existential followed by universal acceptance represents the requested second existential level. The statement preserves the language on every input.",
+      "definitions": "The public-coin predicate counts a coin string if a reply is accepted. Existence of the deterministic polynomial-time verifier is explicit.",
+      "dependencies": "The definitions use the pinned Mathlib polynomial-time Turing machine structure and finite Boolean functions as strings.",
+      "hypotheses": "The Turing machine has polynomial time in the serialized input length. Both message lengths can be increased to a common polynomial by padding.",
+      "nonvacuity": "A verifier that always accepts realizes the language of all inputs with every coin string counted. One that rejects every input realizes the empty language.",
+      "quantifiers": "Every binary language and input is bound. Each witness and challenge is indexed by a finite set whose cardinality is fixed by its bit length.",
+      "scope_and_credit": "The fixed source states the unconditional goal and cites the original uniform hardness and randomness paper. Its Section 8.3 gives the same direction.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The two delimiters are distinct from encoded bits. The length budget remains defined at the empty input and the coin count remains finite.",
+      "clause": "target",
+      "conclusion": "Existential followed by universal acceptance represents the requested second existential level. The statement preserves the language on every input.",
+      "definitions": "The existential block supplies a length-bounded string before the universal block ranges over its strings at the same padded length.",
+      "dependencies": "The definitions use the pinned Mathlib polynomial-time Turing machine structure and finite Boolean functions as strings.",
+      "hypotheses": "The Turing machine has polynomial time in the serialized input length. Both message lengths can be increased to a common polynomial by padding.",
+      "nonvacuity": "A verifier that always accepts realizes the language of all inputs with every coin string counted. One that rejects every input realizes the empty language.",
+      "quantifiers": "Every binary language and input is bound. Each witness and challenge is indexed by a finite set whose cardinality is fixed by its bit length.",
+      "scope_and_credit": "The fixed source states the unconditional goal and cites the original uniform hardness and randomness paper. Its Section 8.3 gives the same direction.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "a3f02db49308bef6501c556c100911f941b8963cb2cd550152400b4781c102c1",
+  "repository": "lean4human/L4H-20261216-062205-6A8D-UnconditionalArthurMerlinExistentialContainment",
+  "reviewer_operation": "site-review-390CxSOZRnKw5HGP66UPGIOK3HGLtBWZhBQr7r81uxk",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The fixed Problem block and Section 8.3 ask for the unconditional containment. The Lean formula quantifies over languages and gives the same existential-then-universal order. The frozen statement binds all parameters using the explicit language, verifier and encoding definitions. This is the independent open question that gives the entry its title. The promise and advice variants in the cited literature do not establish the uniform language inclusion.",
+  "source_digest": "97526e48228c954c94c34a8b44e26090bfacefd6fe83d68fe9a5d91849c4227e",
+  "target_id": "proposition"
+}
