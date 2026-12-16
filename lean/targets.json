@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-062205-6A8D-UnconditionalArthurMerlinExistentialContainment",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "053e529d54e13a002ee80bc936a4f7b5d6e7648cd28863fdcad00c48a6ebe245",
+      "source": {
+        "revision": "97732d4abb6e00ff020888a74afa8a7d9351d703",
+        "path": "README.md",
+        "sha256": "97526e48228c954c94c34a8b44e26090bfacefd6fe83d68fe9a5d91849c4227e",
+        "authors": [
+          "Dan Gutfreund",
+          "Ronen Shaltiel",
+          "Amnon Ta-Shma"
+        ],
+        "locator": "Open Problem Garden, node 454, Problem, unconditional containment",
+        "prior_credit": "Dan Gutfreund, Ronen Shaltiel and Amnon Ta-Shma set out this goal in Section 8.3 of their 2003 paper. The bibliography in the 2007 Open Problem Garden entry by Ronen Shaltiel and Christopher Umans marks the conference version as the original source."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is $\\mathrm{AM}\\subseteq\\Sigma_2^P$ unconditionally? For every Arthur–Merlin language $L$, must there be a deterministic polynomial time predicate $V$ and a polynomial length $m$ such that $$x\\in L\\iff\\exists u\\in\\{0,1\\}^{m(|x|)}\\ \\forall v\\in\\{0,1\\}^{m(|x|)}\\ V(x,u,v)=1?$$",
+          "title": "Unconditional containment of Arthur Merlin languages in the second existential level",
+          "value": "This asks whether the random first message can be eliminated using an existential block followed by a universal block."
+        },
+        "zh": {
+          "statement": "能否无条件证明 $\\mathrm{AM}\\subseteq\\Sigma_2^P$？对于每个阿瑟梅林语言 $L$，是否存在确定性多项式时间谓词 $V$ 和多项式长度 $m$，使得 $$x\\in L\\iff\\exists u\\in\\{0,1\\}^{m(|x|)}\\ \\forall v\\in\\{0,1\\}^{m(|x|)}\\ V(x,u,v)=1?$$",
+          "title": "阿瑟梅林语言能否无条件归入第二存在层",
+          "value": "该问题考察能否用先存在后全称的两个量词块消去首轮随机消息。"
+        }
+      }
+    }
+  }
 }
