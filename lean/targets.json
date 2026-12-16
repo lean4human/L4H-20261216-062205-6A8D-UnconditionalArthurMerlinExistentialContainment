@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "053e529d54e13a002ee80bc936a4f7b5d6e7648cd28863fdcad00c48a6ebe245",
-      "source": {
-        "revision": "97732d4abb6e00ff020888a74afa8a7d9351d703",
-        "path": "README.md",
-        "sha256": "97526e48228c954c94c34a8b44e26090bfacefd6fe83d68fe9a5d91849c4227e",
-        "authors": [
-          "Dan Gutfreund",
-          "Ronen Shaltiel",
-          "Amnon Ta-Shma"
-        ],
-        "locator": "Open Problem Garden, node 454, Problem, unconditional containment",
-        "prior_credit": "Dan Gutfreund, Ronen Shaltiel and Amnon Ta-Shma set out this goal in Section 8.3 of their 2003 paper. The bibliography in the 2007 Open Problem Garden entry by Ronen Shaltiel and Christopher Umans marks the conference version as the original source."
-      },
       "reading": {
         "en": {
           "statement": "Is $\\mathrm{AM}\\subseteq\\Sigma_2^P$ unconditionally? For every Arthur–Merlin language $L$, must there be a deterministic polynomial time predicate $V$ and a polynomial length $m$ such that $$x\\in L\\iff\\exists u\\in\\{0,1\\}^{m(|x|)}\\ \\forall v\\in\\{0,1\\}^{m(|x|)}\\ V(x,u,v)=1?$$",
@@ -37,7 +23,45 @@
           "title": "阿瑟梅林语言能否无条件归入第二存在层",
           "value": "该问题考察能否用先存在后全称的两个量词块消去首轮随机消息。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The empty input is included. Equality at both probability cutoffs is allowed.",
+        "correspondence": {
+          "conclusion": "The outer universal quantifier ranges over languages and the implication expresses containment.",
+          "correspondence": "The three input strings are separated by two distinct-from-bit delimiters. A fixed finite stack machine runs in polynomial time in the encoded input length and outputs one Boolean. A common bound of the form (n+2)^d absorbs both string lengths by padding and ignoring surplus bits. This preserves the probabilities and both quantifier orders. The two inequalities count good random strings, with each counted once regardless of how many witnesses work.",
+          "definitions": "AM counts accepting coins. The second existential predicate must work on the same language.",
+          "hypotheses": "A single verifier and polynomial bound serve every input of the language.",
+          "reviewer": "site-review-390CxSOZRnKw5HGP66UPGIOK3HGLtBWZhBQr7r81uxk",
+          "scope": "Only the unconditional second existential level is requested here.",
+          "source_statement": "Is $\\mathrm{AM}\\subseteq\\Sigma_2^P$ unconditionally? For every Arthur–Merlin language $L$, must there be a deterministic polynomial time predicate $V$ and a polynomial length $m$ such that $$x\\in L\\iff\\exists u\\in\\{0,1\\}^{m(|x|)}\\ \\forall v\\in\\{0,1\\}^{m(|x|)}\\ V(x,u,v)=1?$$"
+        },
+        "dependencies": "Finite Boolean words, uniform polynomial time via Mathlib stack machines and counting on finite function types.",
+        "domains": "All binary languages, with no promise or advice.",
+        "evidence": {
+          "audit_sha256": "9c65f4e1fac7c9d981fe84f6c2f5642c4698af8af986494e2f3a070981adebc4",
+          "owner_pull_request": 1,
+          "proposal_sha256": "a3f02db49308bef6501c556c100911f941b8963cb2cd550152400b4781c102c1"
+        },
+        "nonvacuity": "Always accepting and always rejecting protocols are examples at opposite extremes.",
+        "preparer": "site-publication-97732d4abb6e00ff020888a74afa8a7d9351d703",
+        "reviewer": "site-review-390CxSOZRnKw5HGP66UPGIOK3HGLtBWZhBQr7r81uxk",
+        "source_sha256": "97526e48228c954c94c34a8b44e26090bfacefd6fe83d68fe9a5d91849c4227e",
+        "target_digest": "053e529d54e13a002ee80bc936a4f7b5d6e7648cd28863fdcad00c48a6ebe245"
+      },
+      "source": {
+        "authors": [
+          "Dan Gutfreund",
+          "Ronen Shaltiel",
+          "Amnon Ta-Shma"
+        ],
+        "locator": "Open Problem Garden, node 454, Problem, unconditional containment",
+        "path": "README.md",
+        "prior_credit": "Dan Gutfreund, Ronen Shaltiel and Amnon Ta-Shma set out this goal in Section 8.3 of their 2003 paper. The bibliography in the 2007 Open Problem Garden entry by Ronen Shaltiel and Christopher Umans marks the conference version as the original source.",
+        "revision": "97732d4abb6e00ff020888a74afa8a7d9351d703",
+        "sha256": "97526e48228c954c94c34a8b44e26090bfacefd6fe83d68fe9a5d91849c4227e"
+      },
+      "state": "ready",
+      "target_digest": "053e529d54e13a002ee80bc936a4f7b5d6e7648cd28863fdcad00c48a6ebe245"
     }
   }
 }

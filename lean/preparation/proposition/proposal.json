@@ -1,0 +1,89 @@
+{
+  "clauses": [
+    {
+      "excerpt": "unconditionally",
+      "id": "unconditional",
+      "lean_fragment": "∀ L : LanguageAM, publicCoin L → existentialLevel L",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "\\mathcal{AM}",
+      "id": "source",
+      "lean_fragment": "publicCoin L",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "\\Sigma_2",
+      "id": "target",
+      "lean_fragment": "∃ a : MessageAM m, ∀ b : MessageAM m,",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-97732d4abb6e00ff020888a74afa8a7d9351d703",
+  "reading": {
+    "en": {
+      "contribution": "This asks whether the random first message can be eliminated using an existential block followed by a universal block.",
+      "credit": "Dan Gutfreund, Ronen Shaltiel and Amnon Ta-Shma set out this goal in Section 8.3 of their 2003 paper. The bibliography in the 2007 Open Problem Garden entry by Ronen Shaltiel and Christopher Umans marks the conference version as the original source.",
+      "motivation": "The order of the blocks matters because a Merlin message can depend on the random string.",
+      "statement": "Is $\\mathrm{AM}\\subseteq\\Sigma_2^P$ unconditionally? For every Arthur–Merlin language $L$, must there be a deterministic polynomial time predicate $V$ and a polynomial length $m$ such that $$x\\in L\\iff\\exists u\\in\\{0,1\\}^{m(|x|)}\\ \\forall v\\in\\{0,1\\}^{m(|x|)}\\ V(x,u,v)=1?$$",
+      "title": "Unconditional containment of Arthur Merlin languages in the second existential level"
+    },
+    "zh": {
+      "contribution": "该问题考察能否用先存在后全称的两个量词块消去首轮随机消息。",
+      "credit": "Dan Gutfreund、Ronen Shaltiel 和 Amnon Ta-Shma 在 2003 年论文第 8.3 节提出这一目标。Ronen Shaltiel 和 Christopher Umans 整理的 2007 年 Open Problem Garden 条目在书目中将会议版标为原始出处。",
+      "motivation": "Merlin 可以根据随机串选择回答，因此量词顺序会影响结论。",
+      "statement": "能否无条件证明 $\\mathrm{AM}\\subseteq\\Sigma_2^P$？对于每个阿瑟梅林语言 $L$，是否存在确定性多项式时间谓词 $V$ 和多项式长度 $m$，使得 $$x\\in L\\iff\\exists u\\in\\{0,1\\}^{m(|x|)}\\ \\forall v\\in\\{0,1\\}^{m(|x|)}\\ V(x,u,v)=1?$$",
+      "title": "阿瑟梅林语言能否无条件归入第二存在层"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-062205-6A8D-UnconditionalArthurMerlinExistentialContainment",
+  "review_scope": {
+    "boundary_cases": "The empty input is included. Equality at both probability cutoffs is allowed.",
+    "correspondence": {
+      "conclusion": "The outer universal quantifier ranges over languages and the implication expresses containment.",
+      "correspondence": "The three input strings are separated by two distinct-from-bit delimiters. A fixed finite stack machine runs in polynomial time in the encoded input length and outputs one Boolean. A common bound of the form (n+2)^d absorbs both string lengths by padding and ignoring surplus bits. This preserves the probabilities and both quantifier orders. The two inequalities count good random strings, with each counted once regardless of how many witnesses work.",
+      "definitions": "AM counts accepting coins. The second existential predicate must work on the same language.",
+      "hypotheses": "A single verifier and polynomial bound serve every input of the language.",
+      "reviewer": "site-review-390CxSOZRnKw5HGP66UPGIOK3HGLtBWZhBQr7r81uxk",
+      "scope": "Only the unconditional second existential level is requested here.",
+      "source_statement": "Is $\\mathrm{AM}\\subseteq\\Sigma_2^P$ unconditionally? For every Arthur–Merlin language $L$, must there be a deterministic polynomial time predicate $V$ and a polynomial length $m$ such that $$x\\in L\\iff\\exists u\\in\\{0,1\\}^{m(|x|)}\\ \\forall v\\in\\{0,1\\}^{m(|x|)}\\ V(x,u,v)=1?$$"
+    },
+    "dependencies": "Finite Boolean words, uniform polynomial time via Mathlib stack machines and counting on finite function types.",
+    "domains": "All binary languages, with no promise or advice.",
+    "nonvacuity": "Always accepting and always rejecting protocols are examples at opposite extremes.",
+    "preparer": "site-publication-97732d4abb6e00ff020888a74afa8a7d9351d703",
+    "reviewer": "site-review-390CxSOZRnKw5HGP66UPGIOK3HGLtBWZhBQr7r81uxk",
+    "source_sha256": "97526e48228c954c94c34a8b44e26090bfacefd6fe83d68fe9a5d91849c4227e",
+    "target_digest": "053e529d54e13a002ee80bc936a4f7b5d6e7648cd28863fdcad00c48a6ebe245"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Dan Gutfreund",
+      "Ronen Shaltiel",
+      "Amnon Ta-Shma"
+    ],
+    "locator": "Open Problem Garden, node 454, Problem, unconditional containment",
+    "path": "README.md",
+    "prior_credit": "Dan Gutfreund, Ronen Shaltiel and Amnon Ta-Shma set out this goal in Section 8.3 of their 2003 paper. The bibliography in the 2007 Open Problem Garden entry by Ronen Shaltiel and Christopher Umans marks the conference version as the original source.",
+    "revision": "97732d4abb6e00ff020888a74afa8a7d9351d703",
+    "sha256": "97526e48228c954c94c34a8b44e26090bfacefd6fe83d68fe9a5d91849c4227e"
+  },
+  "source_digest": "97526e48228c954c94c34a8b44e26090bfacefd6fe83d68fe9a5d91849c4227e",
+  "sources": {
+    "README.md": {
+      "sha256": "97526e48228c954c94c34a8b44e26090bfacefd6fe83d68fe9a5d91849c4227e"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Computability.TuringMachine.Computable\nimport Mathlib.Data.Fintype.Pi\nimport Mathlib.Data.Fintype.Card\n\nabbrev WordAM := List Bool\nabbrev LanguageAM := Set WordAM\nabbrev MessageAM (n : ℕ) := Fin n → Bool\nabbrev InputAM := WordAM × WordAM × WordAM\n\ndef serialAM : InputAM → List (Option Bool)\n  | (x, a, b) => (x.map some) ++ (none :: a.map some) ++ (none :: b.map some)\n\ndef polynomialTest (p : InputAM → Bool) : Prop :=\n  Nonempty (Turing.TM2ComputableInPolyTime serialAM (fun bit => [bit]) p)\n\ndef budgetAM (d : ℕ) (x : WordAM) := (x.length + 2) ^ d\n\nnoncomputable def acceptingCoins (p : InputAM → Bool) (x : WordAM) (m : ℕ) : ℕ := by\n  classical\n  let accepts := fun r : MessageAM m =>\n    ∃ a : MessageAM m, p (x, List.ofFn r, List.ofFn a) = true\n  exact (Finset.filter accepts Finset.univ).card\n\ndef publicCoin (L : LanguageAM) : Prop :=\n  ∃ p : InputAM → Bool, polynomialTest p ∧ ∃ d : ℕ, ∀ x : WordAM,\n    let m := budgetAM d x\n    let c := acceptingCoins p x m\n    (x ∈ L → 3 * c ≥ 2 * 2 ^ m) ∧ (x ∉ L → 3 * c ≤ 2 ^ m)\n\ndef existentialLevel (L : LanguageAM) : Prop :=\n  ∃ p : InputAM → Bool, polynomialTest p ∧ ∃ d : ℕ, ∀ x : WordAM,\n    let m := budgetAM d x\n    x ∈ L ↔ ∃ a : MessageAM m, ∀ b : MessageAM m,\n      p (x, List.ofFn a, List.ofFn b) = true\n\ndef wishpool_target_prop : Prop :=\n  ∀ L : LanguageAM, publicCoin L → existentialLevel L",
+    "state": "preparing",
+    "target_digest": "053e529d54e13a002ee80bc936a4f7b5d6e7648cd28863fdcad00c48a6ebe245"
+  },
+  "target_id": "proposition"
+}
